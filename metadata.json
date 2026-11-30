@@ -1,0 +1,6 @@
+{
+  "name": "Harrow & Cord",
+  "description": "Benchmade Goodyear-welted formal shoewear atelier and direct-to-collector storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
